@@ -288,6 +288,13 @@ figcaption {
 .figure-row figure { margin: 0; }
 figure.narrow img { max-width: 26rem; }
 
+/* ---------- Tables ---------- */
+
+.table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+table { width: 100%; border-collapse: collapse; font-size: 0.93rem; background: var(--surface); }
+th, td { text-align: left; padding: 0.5rem 0.75rem; border: 1px solid var(--rule); }
+th { font-weight: 600; }
+
 /* ---------- Placeholders (fill these in before publishing) ---------- */
 
 .placeholder {
